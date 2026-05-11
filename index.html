@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crayfish River MVP</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1 class="visually-hidden">Crayfish River MVP</h1>
+
+      <section id="startScreen" class="overlay active" aria-live="polite">
+        <div class="panel">
+          <h2>🦞 クレイフィッシュ・リバー</h2>
+          <p>川底でエサを集め、魚とゴミを避けよう！</p>
+          <ul>
+            <li>操作: Arrow / WASD</li>
+            <li>制限時間: 60秒</li>
+            <li>目標スコアを達成すると勝利</li>
+          </ul>
+          <button id="startBtn" type="button">ゲーム開始</button>
+        </div>
+      </section>
+
+      <section class="hud" aria-label="ゲームHUD">
+        <div>Score: <span id="scoreValue">0</span></div>
+        <div>HP: <span id="hpValue">3</span></div>
+        <div>Time: <span id="timeValue">60</span></div>
+        <div>Target: <span id="targetValue">20</span></div>
+      </section>
+
+      <canvas id="gameCanvas" width="960" height="540" aria-label="ゲーム画面"></canvas>
+
+      <section id="gameOverScreen" class="overlay" aria-live="polite">
+        <div class="panel">
+          <h2 id="resultTitle">結果</h2>
+          <p id="resultMessage"></p>
+          <p>Final Score: <span id="finalScore">0</span></p>
+          <button id="restartBtn" type="button">リスタート</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
